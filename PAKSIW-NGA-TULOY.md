@@ -1,3 +1,5 @@
-![IMG_20240407_154047~2](https://github.com/juvimardesabille/juvimar-s-specialty/assets/170509659/fd7b97a3-408b-433a-bf3f-9258ba8b30f2)
+
+![received_280861915029598](https://github.com/juvimardesabille/juvimar-s-specialty/assets/170509659/cc983bfd-06f2-44c7-8eed-07a915f0aaef)
+
 
 "Reel in the taste of perfection with our impeccably prepared fish dishes."
